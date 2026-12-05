@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.1"
+  version: "0.6.0"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://codeload.github.com/NVIDIA/nvalchemi-toolkit-ops/tar.gz/refs/tags/v${{ version }}
-  sha256: 9035dc52230e65b6a736376ca476b8578b7c29337876e21512150aee7250d1ea
+  sha256: 606aaaf0c8f3b251a9e930c6560086bc45babdc1bcf3437f943dbaba511c9617
 
 build:
   number: 0
